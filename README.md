@@ -1,4 +1,4 @@
-# Dental-Image-Labeler
+# Segmentation-Image-Labeler
 
 A PySide6-based application for labeling dental images with semantic segmentation masks.
 
